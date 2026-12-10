@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta name="author" content="francescoperale">
+<meta name="description" content="francescoperale">
+<meta name="keywords" content="francescoperale">
+<head>
+    <meta http-equiv="Cache-Control" content="max-age=31536000, must-revalidate">
+    <link rel="icon" type="image/x-icon" href="homelesslogo_2.ico">
+    <link rel="stylesheet" href="style.css">
+    <title>Studio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+<br>
+<div class="studio" style="text-align: center;">
+we stayed in textual touch in a closely closed shared open studio
+   stayed in textual touch
+
+<br> first session took place on <u>Monday 09/02/2026 at 8PM</u> <br><br>
+participants in order of appearance:<br>
+Mia Ferrari <br>
+Cédric Weber <br>
+Arthur Hanstein <br>
+Lucia Böhm <br>
+  
+</div>
+<!--
+<br><br>
+
+<div class="image-container">
+  <img src="/images3/wizard_lecture.webp" alt="Centered Image">
+</div>
+<br><br><br>
+
+<div class="studio" style="text-align: center;">
+getting together as sharing is not always meant to be finished work  <br>
+    - <br>
+questions, feedback and comments are always welcome  
+</div>
+-->
+
+<br><br><br>
+
+<!-- Simple Instant Carousel Start -->
+<div class="simple-carousel">
+
+  <div class="slide active">
+    <img src="/images3/mia.webp" alt="mia"><br>
+    <div class="caption">trailer from a live improvised musical performance of her father</div>
+  </div>
+
+  <div class="slide">
+    <img src="/images3/cédric.webp" alt="cédric"><br>
+    <div class="caption">slideshow with live reading about found pictures of his grandfather's wood work</div>
+  </div>
+
+  <div class="slide">
+    <img src="/images3/arthur.webp" alt="arthur"><br>
+    <div class="caption">from craftmanship to industrialization and the faking of it</div>
+  </div>
+
+  <div class="slide">
+    <img src="/images3/lucia.webp" alt="lucia"><br>
+    <div class="caption">talk on empty spaces around the city and their potentials to be explored</div>
+  </div>
+
+</div>
+
+<style>
+.simple-carousel {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.slide {
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.caption {
+  text-align: center;
+}
+</style>
+
+<script>
+let slides = document.querySelectorAll(".simple-carousel .slide");
+let current = 0;
+
+setInterval(() => {
+  slides[current].classList.remove("active");
+  current = (current + 1) % slides.length;
+  slides[current].classList.add("active");
+}, 5000);
+</script>
+<!-- Simple Instant Carousel End -->
+
+</body>
+
